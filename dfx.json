@@ -1,0 +1,15 @@
+{
+  "canisters": {
+    "cretechain_backend": {
+      "type": "rust",
+      "main": "src/cretechain_backend/src/lib.rs",
+      "candid": "src/cretechain_backend/src/cretechain_backend.did",
+      "package": "cretechain_backend"
+    },
+    "cretechain_frontend": {
+      "type": "assets",
+      "source": ["src/cretechain_frontend"],
+      "dependencies": ["cretechain_backend"]
+    }
+  }
+}

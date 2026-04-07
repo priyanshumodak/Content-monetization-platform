@@ -1,0 +1,5 @@
+[workspace]
+members = [
+    "src/cretechain_backend"
+]
+resolver = "2"

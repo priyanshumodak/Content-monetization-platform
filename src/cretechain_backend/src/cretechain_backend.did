@@ -1,0 +1,27 @@
+service : {
+  add_content : (text, text, text, vec text, float64, bool, opt text) -> (record {
+    id: nat64;
+    creator: text;
+    title: text;
+    content_type: text;
+    description: text;
+    tags: vec text;
+    price_icp: float64;
+    earnings: float64;
+    views: nat64;
+    likes: nat64;
+    comments: nat64;
+    is_premium: bool;
+    created_at: nat64;
+    url: opt text;
+  });
+  get_contents : () -> (vec record { /* ...fields... */ });
+  get_content : (nat64) -> (opt record { /* ...fields... */ });
+  get_featured_content : () -> (vec record { /* ...fields... */ });
+  get_stats : () -> (nat64, float64, nat64, float64);
+  like_content : (nat64) -> (bool);
+  view_content : (nat64) -> (bool);
+  buy_content : (nat64, float64) -> (bool);
+  add_comment : (nat64, text) -> (opt record { /* ...fields... */ });
+  get_comments : (nat64) -> (vec record { /* ...fields... */ });
+}
